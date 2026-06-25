@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "My Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get data",
+      "request": {
+        "method": "GET",
+        "url": "postman-echo.com/get"
+      }
+    },
+    {
+      "name": "Post data",
+      "request": {
+        "method": "POST",
+        "url": "postman-echo.com/post"
+      }
+    },
+    {
+      "name": "https://api.inistate.com/api/activity",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Authorization", "value": "fsk 6ce9ae19-5e1f-4bd4-b4e5-b1cf9063c305:6b525b981c4141af916352a6fe06c87a"},
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "tz", "value": "Asia/Singapore"},
+          {"key": "wsId", "value": "8047"}
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"moduleId\":\"34646\",\"activityId\":\"create\",\"payload\":{\"asKWmX\":null,\"lSNycC\":null,\"yNryUb\":null,\"xYiMxm\":null,\"vRaVrP\":null,\"vRaVrPId\":null,\"fNYZwx\":null,\"qExwqJ\":null,\"ydttfZ\":null,\"kiXRVS\":null,\"hluHyF\":null}}",
+          "options": {"raw": {"language": "json"}}
+        },
+        "url": "https://api.inistate.com/api/activity",
+        "description": "Generated from cURL"
+  }
+}
+  ]
+}
